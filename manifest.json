@@ -1,0 +1,26 @@
+{
+  "manifest_version": 3,
+  "name": "ReplyPulse \u2014 Follow-Up Nudger",
+  "version": "1.0.0",
+  "description": "Zero-login follow-up reminder tracker for sent emails with business-day math and warm nudge scripts.",
+  "permissions": [
+    "storage",
+    "alarms",
+    "notifications",
+    "activeTab",
+    "scripting",
+    "clipboardWrite"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup/popup.html",
+    "default_title": "ReplyPulse"
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}

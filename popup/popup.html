@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><title>ReplyPulse</title><link rel="stylesheet" href="popup.css"></head>
+<body>
+  <div class="app">
+    <header class="header">
+      <div class="brand">
+        <div class="brand-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="9 17 4 12 9 7"/><path d="M20 18v-2a4 4 0 0 0-4-4H4"/></svg></div>
+        <div><h1>ReplyPulse</h1><span class="sub">Zero-Login Follow-Up Nudger</span></div>
+      </div>
+      <button class="btn btn-sm" id="extractTabBtn" title="Read subject &amp; sender from active email tab">Track Active Tab</button>
+    </header>
+
+    <section class="card col">
+      <div class="row">
+        <span class="section-label" style="margin:0">Track Thread or Open Loop</span>
+        <button class="btn btn-ghost btn-xs" id="clearFormBtn">Clear Form</button>
+      </div>
+      <div class="row">
+        <input class="input" id="rName" placeholder="Recipient (e.g., Alex)">
+        <select class="input" id="rDays" style="width:128px">
+          <option value="1">1 bus. day</option>
+          <option value="2">2 bus. days</option>
+          <option value="3" selected>3 bus. days</option>
+          <option value="5">5 bus. days</option>
+          <option value="7">7 bus. days</option>
+          <option value="custom">Custom date...</option>
+        </select>
+      </div>
+      <div class="row" id="customDateRow" style="display:none">
+        <span style="font-size:11.5px;color:var(--muted)">Follow-up date (9:00 AM):</span>
+        <input type="date" class="input" id="rDate" style="width:155px">
+      </div>
+      <div class="row">
+        <input class="input" id="rSub" placeholder="Subject / Topic">
+        <button class="btn btn-primary" id="addBtn">Track</button>
+      </div>
+    </section>
+
+    <div class="row">
+      <div class="segmented" id="tabFilter" style="flex:1">
+        <button class="seg-btn active" data-tab="waiting" id="activeTabBtn">Active (0)</button>
+        <button class="seg-btn" data-tab="done" id="doneTabBtn">Completed (0)</button>
+      </div>
+      <button class="btn btn-ghost btn-xs" id="clearDoneBtn" style="display:none">Clear Completed</button>
+      <button class="btn btn-ghost btn-xs" id="clearAllBtn">Clear All</button>
+    </div>
+
+    <div class="list" id="rpList" style="max-height:220px"></div>
+    <footer class="footer"><span>Due at 9:00 AM · Skips weekends</span><span>Zero OAuth</span></footer>
+  </div>
+  <div class="toast" id="toast"></div>
+  <script src="popup.js"></script>
+</body>
+</html>
