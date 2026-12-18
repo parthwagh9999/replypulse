@@ -6,6 +6,16 @@
 
 ![ReplyPulse Preview](docs/preview.png)
 
+## What It Can Do (Screenshots)
+
+| 1. Follow-Up Radar | 2. Scheduled Follow-Up Queue |
+| :---: | :---: |
+| ![1. Follow-Up Radar](docs/01-overview.png)<br>_Clean input panel to track threads awaiting replies across email or apps._ | ![2. Scheduled Follow-Up Queue](docs/02-action.png)<br>_Tracks contacts, subjects, and overdue/due countdown badges._ |
+
+| 3. Instant Polite Nudge | 4. Mark Replied & Reset Form |
+| :---: | :---: |
+| ![3. Instant Polite Nudge](docs/03-controls.png)<br>_Generates ready-to-paste follow-up nudge templates in one click._ | ![4. Mark Replied & Reset Form](docs/04-result.png)<br>_Check off replied items cleanly and clear the quick entry form._ |
+
 ## Overview
 Zero-login follow-up reminder tracker for sent emails with business-day math and warm nudge scripts. Built using `Toolbar Action Popup, Background Service Worker` with `chrome.storage.local` persistence and zero external dependencies.
 
@@ -55,6 +65,10 @@ background.js
 manifest.json
 docs/
   preview.png
+  01-overview.png
+  02-action.png
+  03-controls.png
+  04-result.png
 icons/
   icon128.png
   icon16.png
